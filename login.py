@@ -8,3 +8,14 @@ def login():
         print("Wrong password.")
 
 login()
+
+
+def logout():
+    choice = input("Log out? (y/n): ")
+
+    if choice == "y":
+        print("Logged out!")
+    else:
+        print("Still logged in.")
+
+logout()
